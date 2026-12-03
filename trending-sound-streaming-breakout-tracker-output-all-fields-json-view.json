@@ -1,0 +1,1894 @@
+[
+  {
+    "schemaVersion": "1.0",
+    "runId": "u83DNHLye71UY57H7",
+    "monitorId": "readme-demo",
+    "observedAt": "2026-12-03T01:12:11.077Z",
+    "platform": "tiktok",
+    "soundId": "7211105586333632514",
+    "soundUrl": "https://www.tiktok.com/music/Beauty-School-Dropout-From-Grease-7211105586333632514",
+    "title": "Beauty School Dropout - From “Grease”",
+    "artist": "Frankie Avalon",
+    "originalAudio": false,
+    "discoveredBy": "tiktok_viral_chart",
+    "social": {
+      "market": "GLOBAL",
+      "usageCount": 30232,
+      "usageUnit": "videos_using_sound",
+      "rank": 1,
+      "rankScope": "tiktok_global_viral_50",
+      "isTrending": null,
+      "metricAsOf": "2026-12-03T01:12:11.077Z",
+      "growth1dPct": null,
+      "growth1dAbsolute": null,
+      "growth7dPct": null,
+      "growth7dAbsolute": null,
+      "growth28dPct": null,
+      "growth28dAbsolute": null,
+      "baselineAt": null,
+      "baselineElapsedHours": null,
+      "rankChange": null
+    },
+    "recording": {
+      "isrc": "NLF057890006",
+      "recordingKey": "isrc:NLF057890006",
+      "title": "Beauty School Dropout (From “Grease”)",
+      "artists": [
+        "Frankie Avalon"
+      ],
+      "matchStatus": "matched",
+      "confidence": 1,
+      "matchReasons": [
+        "TITLE_ARTIST_VERSION_MATCH"
+      ],
+      "links": {
+        "deezer": "https://www.deezer.com/track/781563082",
+        "appleMusic": "https://music.apple.com/us/album/beauty-school-dropout/1440844625?i=1440844704",
+        "spotify": null
+      }
+    },
+    "chart": {
+      "provider": "deezer",
+      "market": "GLOBAL",
+      "chartId": "3155776842",
+      "depth": 100,
+      "coverage": "complete",
+      "status": "not_observed_in_scope",
+      "rank": null,
+      "priorRank": null,
+      "rankChange": null,
+      "asOf": "2026-12-03T01:12:45.361Z"
+    },
+    "signal": {
+      "classification": "insufficient_data",
+      "socialMomentum": null,
+      "reasonCodes": [
+        "NO_7D_BASELINE",
+        "NOT_OBSERVED_IN_COMPLETE_CHART"
+      ],
+      "evidenceCoverage": "partial",
+      "windowDays": 7,
+      "alertCandidate": false
+    },
+    "provenance": [
+      {
+        "provider": "tikhub",
+        "source": "tiktok",
+        "endpoint": "tiktok_app_v3_fetch_music_chart_list",
+        "sourceRecordId": "7211105586333632514",
+        "metric": "videos_using_sound",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer+musicbrainz",
+        "source": "n1-matching-core",
+        "fieldGroup": "recording",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer",
+        "source": "deezer_charts_playlist_3155776842",
+        "fieldGroup": "chart",
+        "observedAt": "2026-12-03T01:12:45.361Z"
+      }
+    ],
+    "warnings": [],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "runId": "u83DNHLye71UY57H7",
+    "monitorId": "readme-demo",
+    "observedAt": "2026-12-03T01:12:11.077Z",
+    "platform": "tiktok",
+    "soundId": "7698515848231372806",
+    "soundUrl": "https://www.tiktok.com/music/Gangster-Bxtch-7698515848231372806",
+    "title": "Gangster Bxtch",
+    "artist": "Additup",
+    "originalAudio": false,
+    "discoveredBy": "tiktok_viral_chart",
+    "social": {
+      "market": "GLOBAL",
+      "usageCount": 13563,
+      "usageUnit": "videos_using_sound",
+      "rank": 2,
+      "rankScope": "tiktok_global_viral_50",
+      "isTrending": null,
+      "metricAsOf": "2026-12-03T01:12:11.077Z",
+      "growth1dPct": null,
+      "growth1dAbsolute": null,
+      "growth7dPct": null,
+      "growth7dAbsolute": null,
+      "growth28dPct": null,
+      "growth28dAbsolute": null,
+      "baselineAt": null,
+      "baselineElapsedHours": null,
+      "rankChange": null
+    },
+    "recording": {
+      "isrc": "USAT22608048",
+      "recordingKey": "isrc:USAT22608048",
+      "title": "Gangster Bxtch",
+      "artists": [
+        "Additup"
+      ],
+      "matchStatus": "matched",
+      "confidence": 1,
+      "matchReasons": [
+        "TITLE_ARTIST_VERSION_MATCH"
+      ],
+      "links": {
+        "deezer": "https://www.deezer.com/track/4392231111",
+        "appleMusic": null,
+        "spotify": null
+      }
+    },
+    "chart": {
+      "provider": "deezer",
+      "market": "GLOBAL",
+      "chartId": "3155776842",
+      "depth": 100,
+      "coverage": "complete",
+      "status": "not_observed_in_scope",
+      "rank": null,
+      "priorRank": null,
+      "rankChange": null,
+      "asOf": "2026-12-03T01:12:45.361Z"
+    },
+    "signal": {
+      "classification": "insufficient_data",
+      "socialMomentum": null,
+      "reasonCodes": [
+        "NO_7D_BASELINE",
+        "NOT_OBSERVED_IN_COMPLETE_CHART"
+      ],
+      "evidenceCoverage": "partial",
+      "windowDays": 7,
+      "alertCandidate": false
+    },
+    "provenance": [
+      {
+        "provider": "tikhub",
+        "source": "tiktok",
+        "endpoint": "tiktok_app_v3_fetch_music_chart_list",
+        "sourceRecordId": "7698515848231372806",
+        "metric": "videos_using_sound",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer+musicbrainz",
+        "source": "n1-matching-core",
+        "fieldGroup": "recording",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer",
+        "source": "deezer_charts_playlist_3155776842",
+        "fieldGroup": "chart",
+        "observedAt": "2026-12-03T01:12:45.361Z"
+      }
+    ],
+    "warnings": [],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "runId": "u83DNHLye71UY57H7",
+    "monitorId": "readme-demo",
+    "observedAt": "2026-12-03T01:12:11.077Z",
+    "platform": "tiktok",
+    "soundId": "222454852260487168",
+    "soundUrl": "https://www.tiktok.com/music/All-I-Want-For-Christmas-Is-You-222454852260487168",
+    "title": "All I Want For Christmas Is You",
+    "artist": "Mariah Carey",
+    "originalAudio": false,
+    "discoveredBy": "tiktok_viral_chart",
+    "social": {
+      "market": "GLOBAL",
+      "usageCount": 16694188,
+      "usageUnit": "videos_using_sound",
+      "rank": 3,
+      "rankScope": "tiktok_global_viral_50",
+      "isTrending": null,
+      "metricAsOf": "2026-12-03T01:12:11.077Z",
+      "growth1dPct": null,
+      "growth1dAbsolute": null,
+      "growth7dPct": null,
+      "growth7dAbsolute": null,
+      "growth28dPct": null,
+      "growth28dAbsolute": null,
+      "baselineAt": null,
+      "baselineElapsedHours": null,
+      "rankChange": null
+    },
+    "recording": {
+      "isrc": "USSM19400325",
+      "recordingKey": "isrc:USSM19400325",
+      "title": "All I Want for Christmas Is You",
+      "artists": [
+        "Mariah Carey"
+      ],
+      "matchStatus": "matched",
+      "confidence": 1,
+      "matchReasons": [
+        "TITLE_ARTIST_VERSION_MATCH"
+      ],
+      "links": {
+        "deezer": "https://www.deezer.com/track/62710442",
+        "appleMusic": "https://music.apple.com/us/song/1777295881",
+        "spotify": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn"
+      }
+    },
+    "chart": {
+      "provider": "deezer",
+      "market": "GLOBAL",
+      "chartId": "3155776842",
+      "depth": 100,
+      "coverage": "complete",
+      "status": "observed",
+      "rank": 1,
+      "priorRank": null,
+      "rankChange": null,
+      "asOf": "2026-12-03T01:12:45.361Z"
+    },
+    "signal": {
+      "classification": "chart_present",
+      "socialMomentum": null,
+      "reasonCodes": [
+        "NO_7D_BASELINE",
+        "OBSERVED_IN_CHART"
+      ],
+      "evidenceCoverage": "partial",
+      "windowDays": 7,
+      "alertCandidate": false
+    },
+    "provenance": [
+      {
+        "provider": "tikhub",
+        "source": "tiktok",
+        "endpoint": "tiktok_app_v3_fetch_music_chart_list",
+        "sourceRecordId": "222454852260487168",
+        "metric": "videos_using_sound",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer+musicbrainz",
+        "source": "n1-matching-core",
+        "fieldGroup": "recording",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer",
+        "source": "deezer_charts_playlist_3155776842",
+        "fieldGroup": "chart",
+        "observedAt": "2026-12-03T01:12:45.361Z"
+      }
+    ],
+    "warnings": [],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "runId": "u83DNHLye71UY57H7",
+    "monitorId": "readme-demo",
+    "observedAt": "2026-12-03T01:12:11.077Z",
+    "platform": "tiktok",
+    "soundId": "7609830978302887953",
+    "soundUrl": "https://www.tiktok.com/music/Bounce-it-7609830978302887953",
+    "title": "Bounce it",
+    "artist": "Biggs money",
+    "originalAudio": false,
+    "discoveredBy": "tiktok_viral_chart",
+    "social": {
+      "market": "GLOBAL",
+      "usageCount": 456129,
+      "usageUnit": "videos_using_sound",
+      "rank": 4,
+      "rankScope": "tiktok_global_viral_50",
+      "isTrending": null,
+      "metricAsOf": "2026-12-03T01:12:11.077Z",
+      "growth1dPct": null,
+      "growth1dAbsolute": null,
+      "growth7dPct": null,
+      "growth7dAbsolute": null,
+      "growth28dPct": null,
+      "growth28dAbsolute": null,
+      "baselineAt": null,
+      "baselineElapsedHours": null,
+      "rankChange": null
+    },
+    "recording": {
+      "isrc": "QZMEP2618636",
+      "recordingKey": "isrc:QZMEP2618636",
+      "title": "Bounce it",
+      "artists": [
+        "Biggs money"
+      ],
+      "matchStatus": "matched",
+      "confidence": 1,
+      "matchReasons": [
+        "TITLE_ARTIST_VERSION_MATCH"
+      ],
+      "links": {
+        "deezer": "https://www.deezer.com/track/3860821901",
+        "appleMusic": null,
+        "spotify": null
+      }
+    },
+    "chart": {
+      "provider": "deezer",
+      "market": "GLOBAL",
+      "chartId": "3155776842",
+      "depth": 100,
+      "coverage": "complete",
+      "status": "not_observed_in_scope",
+      "rank": null,
+      "priorRank": null,
+      "rankChange": null,
+      "asOf": "2026-12-03T01:12:45.361Z"
+    },
+    "signal": {
+      "classification": "insufficient_data",
+      "socialMomentum": null,
+      "reasonCodes": [
+        "NO_7D_BASELINE",
+        "NOT_OBSERVED_IN_COMPLETE_CHART"
+      ],
+      "evidenceCoverage": "partial",
+      "windowDays": 7,
+      "alertCandidate": false
+    },
+    "provenance": [
+      {
+        "provider": "tikhub",
+        "source": "tiktok",
+        "endpoint": "tiktok_app_v3_fetch_music_chart_list",
+        "sourceRecordId": "7609830978302887953",
+        "metric": "videos_using_sound",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer+musicbrainz",
+        "source": "n1-matching-core",
+        "fieldGroup": "recording",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer",
+        "source": "deezer_charts_playlist_3155776842",
+        "fieldGroup": "chart",
+        "observedAt": "2026-12-03T01:12:45.361Z"
+      }
+    ],
+    "warnings": [],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "runId": "u83DNHLye71UY57H7",
+    "monitorId": "readme-demo",
+    "observedAt": "2026-12-03T01:12:11.077Z",
+    "platform": "tiktok",
+    "soundId": "7690864823584065542",
+    "soundUrl": "https://www.tiktok.com/music/Acting-Like-You-Kanye-7690864823584065542",
+    "title": "Acting Like You Kanye",
+    "artist": "Raud",
+    "originalAudio": false,
+    "discoveredBy": "tiktok_viral_chart",
+    "social": {
+      "market": "GLOBAL",
+      "usageCount": 2741,
+      "usageUnit": "videos_using_sound",
+      "rank": 5,
+      "rankScope": "tiktok_global_viral_50",
+      "isTrending": null,
+      "metricAsOf": "2026-12-03T01:12:11.077Z",
+      "growth1dPct": null,
+      "growth1dAbsolute": null,
+      "growth7dPct": null,
+      "growth7dAbsolute": null,
+      "growth28dPct": null,
+      "growth28dAbsolute": null,
+      "baselineAt": null,
+      "baselineElapsedHours": null,
+      "rankChange": null
+    },
+    "recording": {
+      "isrc": "CA5KR2675455",
+      "recordingKey": "isrc:CA5KR2675455",
+      "title": "Acting Like You Kanye",
+      "artists": [
+        "Raud"
+      ],
+      "matchStatus": "matched",
+      "confidence": 1,
+      "matchReasons": [
+        "TITLE_ARTIST_VERSION_MATCH"
+      ],
+      "links": {
+        "deezer": "https://www.deezer.com/track/4316109492",
+        "appleMusic": null,
+        "spotify": null
+      }
+    },
+    "chart": {
+      "provider": "deezer",
+      "market": "GLOBAL",
+      "chartId": "3155776842",
+      "depth": 100,
+      "coverage": "complete",
+      "status": "not_observed_in_scope",
+      "rank": null,
+      "priorRank": null,
+      "rankChange": null,
+      "asOf": "2026-12-03T01:12:45.361Z"
+    },
+    "signal": {
+      "classification": "insufficient_data",
+      "socialMomentum": null,
+      "reasonCodes": [
+        "NO_7D_BASELINE",
+        "NOT_OBSERVED_IN_COMPLETE_CHART"
+      ],
+      "evidenceCoverage": "partial",
+      "windowDays": 7,
+      "alertCandidate": false
+    },
+    "provenance": [
+      {
+        "provider": "tikhub",
+        "source": "tiktok",
+        "endpoint": "tiktok_app_v3_fetch_music_chart_list",
+        "sourceRecordId": "7690864823584065542",
+        "metric": "videos_using_sound",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer+musicbrainz",
+        "source": "n1-matching-core",
+        "fieldGroup": "recording",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer",
+        "source": "deezer_charts_playlist_3155776842",
+        "fieldGroup": "chart",
+        "observedAt": "2026-12-03T01:12:45.361Z"
+      }
+    ],
+    "warnings": [],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "runId": "u83DNHLye71UY57H7",
+    "monitorId": "readme-demo",
+    "observedAt": "2026-12-03T01:12:11.077Z",
+    "platform": "tiktok",
+    "soundId": "7499039068946679809",
+    "soundUrl": "https://www.tiktok.com/music/Dior-feat-Chrystal-7499039068946679809",
+    "title": "Dior (feat. Chrystal)",
+    "artist": "MK",
+    "originalAudio": false,
+    "discoveredBy": "tiktok_viral_chart",
+    "social": {
+      "market": "GLOBAL",
+      "usageCount": 119902,
+      "usageUnit": "videos_using_sound",
+      "rank": 6,
+      "rankScope": "tiktok_global_viral_50",
+      "isTrending": null,
+      "metricAsOf": "2026-12-03T01:12:11.077Z",
+      "growth1dPct": null,
+      "growth1dAbsolute": null,
+      "growth7dPct": null,
+      "growth7dAbsolute": null,
+      "growth28dPct": null,
+      "growth28dAbsolute": null,
+      "baselineAt": null,
+      "baselineElapsedHours": null,
+      "rankChange": null
+    },
+    "recording": {
+      "isrc": "GBARL2500597",
+      "recordingKey": "isrc:GBARL2500597",
+      "title": "Dior (feat. Chrystal)",
+      "artists": [
+        "MK"
+      ],
+      "matchStatus": "matched",
+      "confidence": 1,
+      "matchReasons": [
+        "TITLE_ARTIST_VERSION_MATCH"
+      ],
+      "links": {
+        "deezer": "https://www.deezer.com/track/3376615581",
+        "appleMusic": "https://music.apple.com/us/song/6809956214",
+        "spotify": "https://open.spotify.com/track/0GBfO2rFe0VTLBpv6EarPc"
+      }
+    },
+    "chart": {
+      "provider": "deezer",
+      "market": "GLOBAL",
+      "chartId": "3155776842",
+      "depth": 100,
+      "coverage": "complete",
+      "status": "not_observed_in_scope",
+      "rank": null,
+      "priorRank": null,
+      "rankChange": null,
+      "asOf": "2026-12-03T01:12:45.361Z"
+    },
+    "signal": {
+      "classification": "insufficient_data",
+      "socialMomentum": null,
+      "reasonCodes": [
+        "NO_7D_BASELINE",
+        "NOT_OBSERVED_IN_COMPLETE_CHART"
+      ],
+      "evidenceCoverage": "partial",
+      "windowDays": 7,
+      "alertCandidate": false
+    },
+    "provenance": [
+      {
+        "provider": "tikhub",
+        "source": "tiktok",
+        "endpoint": "tiktok_app_v3_fetch_music_chart_list",
+        "sourceRecordId": "7499039068946679809",
+        "metric": "videos_using_sound",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer+musicbrainz",
+        "source": "n1-matching-core",
+        "fieldGroup": "recording",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer",
+        "source": "deezer_charts_playlist_3155776842",
+        "fieldGroup": "chart",
+        "observedAt": "2026-12-03T01:12:45.361Z"
+      }
+    ],
+    "warnings": [],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "runId": "u83DNHLye71UY57H7",
+    "monitorId": "readme-demo",
+    "observedAt": "2026-12-03T01:12:11.077Z",
+    "platform": "tiktok",
+    "soundId": "7066194878719363074",
+    "soundUrl": "https://www.tiktok.com/music/Time-2011-Remastered-Version-7066194878719363074",
+    "title": "Time (2011 Remastered Version)",
+    "artist": "Pink Floyd",
+    "originalAudio": false,
+    "discoveredBy": "tiktok_viral_chart",
+    "social": {
+      "market": "GLOBAL",
+      "usageCount": 175653,
+      "usageUnit": "videos_using_sound",
+      "rank": 7,
+      "rankScope": "tiktok_global_viral_50",
+      "isTrending": null,
+      "metricAsOf": "2026-12-03T01:12:11.077Z",
+      "growth1dPct": null,
+      "growth1dAbsolute": null,
+      "growth7dPct": null,
+      "growth7dAbsolute": null,
+      "growth28dPct": null,
+      "growth28dAbsolute": null,
+      "baselineAt": null,
+      "baselineElapsedHours": null,
+      "rankChange": null
+    },
+    "recording": {
+      "isrc": null,
+      "recordingKey": null,
+      "title": null,
+      "artists": [],
+      "matchStatus": "ambiguous",
+      "confidence": 0.882,
+      "matchReasons": [
+        "SEVERAL_RECORDINGS_FIT_EQUALLY"
+      ],
+      "links": {
+        "deezer": null,
+        "appleMusic": null,
+        "spotify": null
+      }
+    },
+    "chart": {
+      "provider": "deezer",
+      "market": "GLOBAL",
+      "chartId": "3155776842",
+      "depth": 100,
+      "coverage": "complete",
+      "status": "not_applicable",
+      "rank": null,
+      "priorRank": null,
+      "rankChange": null,
+      "asOf": "2026-12-03T01:12:45.361Z"
+    },
+    "signal": {
+      "classification": "insufficient_data",
+      "socialMomentum": null,
+      "reasonCodes": [
+        "NO_7D_BASELINE",
+        "RECORDING_NOT_MATCHED"
+      ],
+      "evidenceCoverage": "insufficient",
+      "windowDays": 7,
+      "alertCandidate": false
+    },
+    "provenance": [
+      {
+        "provider": "tikhub",
+        "source": "tiktok",
+        "endpoint": "tiktok_app_v3_fetch_music_chart_list",
+        "sourceRecordId": "7066194878719363074",
+        "metric": "videos_using_sound",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer",
+        "source": "deezer_charts_playlist_3155776842",
+        "fieldGroup": "chart",
+        "observedAt": "2026-12-03T01:12:45.361Z"
+      }
+    ],
+    "warnings": [],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "runId": "u83DNHLye71UY57H7",
+    "monitorId": "readme-demo",
+    "observedAt": "2026-12-03T01:12:11.077Z",
+    "platform": "tiktok",
+    "soundId": "6921336004851566593",
+    "soundUrl": "https://www.tiktok.com/music/Don-t-You-Worry-Bout-A-Thing-6921336004851566593",
+    "title": "Don't You Worry 'Bout A Thing",
+    "artist": "Tori Kelly",
+    "originalAudio": false,
+    "discoveredBy": "tiktok_viral_chart",
+    "social": {
+      "market": "GLOBAL",
+      "usageCount": 30047,
+      "usageUnit": "videos_using_sound",
+      "rank": 8,
+      "rankScope": "tiktok_global_viral_50",
+      "isTrending": null,
+      "metricAsOf": "2026-12-03T01:12:11.077Z",
+      "growth1dPct": null,
+      "growth1dAbsolute": null,
+      "growth7dPct": null,
+      "growth7dAbsolute": null,
+      "growth28dPct": null,
+      "growth28dAbsolute": null,
+      "baselineAt": null,
+      "baselineElapsedHours": null,
+      "rankChange": null
+    },
+    "recording": {
+      "isrc": null,
+      "recordingKey": null,
+      "title": null,
+      "artists": [],
+      "matchStatus": "ambiguous",
+      "confidence": 1,
+      "matchReasons": [
+        "SEVERAL_RECORDINGS_FIT_EQUALLY"
+      ],
+      "links": {
+        "deezer": null,
+        "appleMusic": null,
+        "spotify": null
+      }
+    },
+    "chart": {
+      "provider": "deezer",
+      "market": "GLOBAL",
+      "chartId": "3155776842",
+      "depth": 100,
+      "coverage": "complete",
+      "status": "not_applicable",
+      "rank": null,
+      "priorRank": null,
+      "rankChange": null,
+      "asOf": "2026-12-03T01:12:45.361Z"
+    },
+    "signal": {
+      "classification": "insufficient_data",
+      "socialMomentum": null,
+      "reasonCodes": [
+        "NO_7D_BASELINE",
+        "RECORDING_NOT_MATCHED"
+      ],
+      "evidenceCoverage": "insufficient",
+      "windowDays": 7,
+      "alertCandidate": false
+    },
+    "provenance": [
+      {
+        "provider": "tikhub",
+        "source": "tiktok",
+        "endpoint": "tiktok_app_v3_fetch_music_chart_list",
+        "sourceRecordId": "6921336004851566593",
+        "metric": "videos_using_sound",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer",
+        "source": "deezer_charts_playlist_3155776842",
+        "fieldGroup": "chart",
+        "observedAt": "2026-12-03T01:12:45.361Z"
+      }
+    ],
+    "warnings": [],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "runId": "u83DNHLye71UY57H7",
+    "monitorId": "readme-demo",
+    "observedAt": "2026-12-03T01:12:11.077Z",
+    "platform": "tiktok",
+    "soundId": "7646573656474961936",
+    "soundUrl": "https://www.tiktok.com/music/Can-I-Ride-7646573656474961936",
+    "title": "Can I Ride",
+    "artist": "SIDEPIECE & 95 South",
+    "originalAudio": false,
+    "discoveredBy": "tiktok_viral_chart",
+    "social": {
+      "market": "GLOBAL",
+      "usageCount": 621749,
+      "usageUnit": "videos_using_sound",
+      "rank": 9,
+      "rankScope": "tiktok_global_viral_50",
+      "isTrending": null,
+      "metricAsOf": "2026-12-03T01:12:11.077Z",
+      "growth1dPct": null,
+      "growth1dAbsolute": null,
+      "growth7dPct": null,
+      "growth7dAbsolute": null,
+      "growth28dPct": null,
+      "growth28dAbsolute": null,
+      "baselineAt": null,
+      "baselineElapsedHours": null,
+      "rankChange": null
+    },
+    "recording": {
+      "isrc": "NL8RL2657350",
+      "recordingKey": "isrc:NL8RL2657350",
+      "title": "Can I Ride",
+      "artists": [
+        "SIDEPIECE"
+      ],
+      "matchStatus": "matched",
+      "confidence": 1,
+      "matchReasons": [
+        "TITLE_ARTIST_VERSION_MATCH"
+      ],
+      "links": {
+        "deezer": "https://www.deezer.com/track/4058034531",
+        "appleMusic": "https://music.apple.com/us/album/can-i-ride/6776035575?i=6776035576",
+        "spotify": "https://open.spotify.com/track/3gXGtYT41b4FXYctdxMwCI"
+      }
+    },
+    "chart": {
+      "provider": "deezer",
+      "market": "GLOBAL",
+      "chartId": "3155776842",
+      "depth": 100,
+      "coverage": "complete",
+      "status": "not_observed_in_scope",
+      "rank": null,
+      "priorRank": null,
+      "rankChange": null,
+      "asOf": "2026-12-03T01:12:45.361Z"
+    },
+    "signal": {
+      "classification": "insufficient_data",
+      "socialMomentum": null,
+      "reasonCodes": [
+        "NO_7D_BASELINE",
+        "NOT_OBSERVED_IN_COMPLETE_CHART"
+      ],
+      "evidenceCoverage": "partial",
+      "windowDays": 7,
+      "alertCandidate": false
+    },
+    "provenance": [
+      {
+        "provider": "tikhub",
+        "source": "tiktok",
+        "endpoint": "tiktok_app_v3_fetch_music_chart_list",
+        "sourceRecordId": "7646573656474961936",
+        "metric": "videos_using_sound",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer+musicbrainz",
+        "source": "n1-matching-core",
+        "fieldGroup": "recording",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer",
+        "source": "deezer_charts_playlist_3155776842",
+        "fieldGroup": "chart",
+        "observedAt": "2026-12-03T01:12:45.361Z"
+      }
+    ],
+    "warnings": [],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "runId": "u83DNHLye71UY57H7",
+    "monitorId": "readme-demo",
+    "observedAt": "2026-12-03T01:12:11.077Z",
+    "platform": "tiktok",
+    "soundId": "7704835141992515585",
+    "soundUrl": "https://www.tiktok.com/music/Top-Uh-It-7704835141992515585",
+    "title": "Top Uh It",
+    "artist": "Lil Baby",
+    "originalAudio": false,
+    "discoveredBy": "tiktok_viral_chart",
+    "social": {
+      "market": "GLOBAL",
+      "usageCount": 16329,
+      "usageUnit": "videos_using_sound",
+      "rank": 10,
+      "rankScope": "tiktok_global_viral_50",
+      "isTrending": null,
+      "metricAsOf": "2026-12-03T01:12:11.077Z",
+      "growth1dPct": null,
+      "growth1dAbsolute": null,
+      "growth7dPct": null,
+      "growth7dAbsolute": null,
+      "growth28dPct": null,
+      "growth28dAbsolute": null,
+      "baselineAt": null,
+      "baselineElapsedHours": null,
+      "rankChange": null
+    },
+    "recording": {
+      "isrc": null,
+      "recordingKey": null,
+      "title": null,
+      "artists": [],
+      "matchStatus": "conflict",
+      "confidence": 1,
+      "matchReasons": [
+        "SOURCES_DISAGREE",
+        "ISRC_ASSIGNED_TO_DIFFERENT_RECORDINGS"
+      ],
+      "links": {
+        "deezer": null,
+        "appleMusic": null,
+        "spotify": null
+      }
+    },
+    "chart": {
+      "provider": "deezer",
+      "market": "GLOBAL",
+      "chartId": "3155776842",
+      "depth": 100,
+      "coverage": "complete",
+      "status": "not_applicable",
+      "rank": null,
+      "priorRank": null,
+      "rankChange": null,
+      "asOf": "2026-12-03T01:12:45.361Z"
+    },
+    "signal": {
+      "classification": "insufficient_data",
+      "socialMomentum": null,
+      "reasonCodes": [
+        "NO_7D_BASELINE",
+        "RECORDING_NOT_MATCHED"
+      ],
+      "evidenceCoverage": "insufficient",
+      "windowDays": 7,
+      "alertCandidate": false
+    },
+    "provenance": [
+      {
+        "provider": "tikhub",
+        "source": "tiktok",
+        "endpoint": "tiktok_app_v3_fetch_music_chart_list",
+        "sourceRecordId": "7704835141992515585",
+        "metric": "videos_using_sound",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer",
+        "source": "deezer_charts_playlist_3155776842",
+        "fieldGroup": "chart",
+        "observedAt": "2026-12-03T01:12:45.361Z"
+      }
+    ],
+    "warnings": [],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "runId": "u83DNHLye71UY57H7",
+    "monitorId": "readme-demo",
+    "observedAt": "2026-12-03T01:12:11.077Z",
+    "platform": "instagram",
+    "soundId": "1360704624496746",
+    "soundUrl": "https://www.instagram.com/reels/audio/1360704624496746/",
+    "title": "Popular (From The Idol Vol. 1 (Music from the HBO Original Series)) [feat. Playboi Carti]",
+    "artist": "The Weeknd, Madonna",
+    "originalAudio": false,
+    "discoveredBy": "pop",
+    "social": {
+      "market": null,
+      "usageCount": 532000,
+      "usageUnit": "reels_using_audio",
+      "rank": null,
+      "rankScope": null,
+      "isTrending": false,
+      "metricAsOf": "2026-12-03T01:12:11.077Z",
+      "growth1dPct": null,
+      "growth1dAbsolute": null,
+      "growth7dPct": null,
+      "growth7dAbsolute": null,
+      "growth28dPct": null,
+      "growth28dAbsolute": null,
+      "baselineAt": null,
+      "baselineElapsedHours": null,
+      "rankChange": null
+    },
+    "recording": {
+      "isrc": "USUG12303876",
+      "recordingKey": "isrc:USUG12303876",
+      "title": "Popular (From The Idol Vol. 1 Music from the HBO Original Series)",
+      "artists": [
+        "The Weeknd"
+      ],
+      "matchStatus": "matched",
+      "confidence": 1,
+      "matchReasons": [
+        "TITLE_ARTIST_VERSION_MATCH",
+        "RECORDING_RELEASED_UNDER_MULTIPLE_ISRCS"
+      ],
+      "links": {
+        "deezer": "https://www.deezer.com/track/2321977215",
+        "appleMusic": null,
+        "spotify": "https://open.spotify.com/track/6WzRpISELf3YglGAh7TXcG"
+      }
+    },
+    "chart": {
+      "provider": "deezer",
+      "market": "GLOBAL",
+      "chartId": "3155776842",
+      "depth": 100,
+      "coverage": "complete",
+      "status": "not_observed_in_scope",
+      "rank": null,
+      "priorRank": null,
+      "rankChange": null,
+      "asOf": "2026-12-03T01:12:45.361Z"
+    },
+    "signal": {
+      "classification": "insufficient_data",
+      "socialMomentum": null,
+      "reasonCodes": [
+        "NO_7D_BASELINE",
+        "NOT_OBSERVED_IN_COMPLETE_CHART"
+      ],
+      "evidenceCoverage": "partial",
+      "windowDays": 7,
+      "alertCandidate": false
+    },
+    "provenance": [
+      {
+        "provider": "tikhub",
+        "source": "instagram",
+        "endpoint": "instagram_v1_fetch_music_posts",
+        "sourceRecordId": "1360704624496746",
+        "metric": "reels_using_audio",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer+musicbrainz",
+        "source": "n1-matching-core",
+        "fieldGroup": "recording",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer",
+        "source": "deezer_charts_playlist_3155776842",
+        "fieldGroup": "chart",
+        "observedAt": "2026-12-03T01:12:45.361Z"
+      }
+    ],
+    "warnings": [],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "runId": "u83DNHLye71UY57H7",
+    "monitorId": "readme-demo",
+    "observedAt": "2026-12-03T01:12:11.077Z",
+    "platform": "instagram",
+    "soundId": "1488376216502989",
+    "soundUrl": "https://www.instagram.com/reels/audio/1488376216502989/",
+    "title": "My Moon My Man",
+    "artist": "speetha",
+    "originalAudio": false,
+    "discoveredBy": "trending",
+    "social": {
+      "market": null,
+      "usageCount": 43000,
+      "usageUnit": "reels_using_audio",
+      "rank": null,
+      "rankScope": null,
+      "isTrending": true,
+      "metricAsOf": "2026-12-03T01:12:11.077Z",
+      "growth1dPct": null,
+      "growth1dAbsolute": null,
+      "growth7dPct": null,
+      "growth7dAbsolute": null,
+      "growth28dPct": null,
+      "growth28dAbsolute": null,
+      "baselineAt": null,
+      "baselineElapsedHours": null,
+      "rankChange": null
+    },
+    "recording": {
+      "isrc": "QTAF42655750",
+      "recordingKey": "isrc:QTAF42655750",
+      "title": "My Moon My Man",
+      "artists": [
+        "speetha"
+      ],
+      "matchStatus": "matched",
+      "confidence": 1,
+      "matchReasons": [
+        "TITLE_ARTIST_VERSION_MATCH"
+      ],
+      "links": {
+        "deezer": "https://www.deezer.com/track/4411530551",
+        "appleMusic": "https://music.apple.com/us/album/my-moon-my-man/6834258629?i=6834258631",
+        "spotify": null
+      }
+    },
+    "chart": {
+      "provider": "deezer",
+      "market": "GLOBAL",
+      "chartId": "3155776842",
+      "depth": 100,
+      "coverage": "complete",
+      "status": "not_observed_in_scope",
+      "rank": null,
+      "priorRank": null,
+      "rankChange": null,
+      "asOf": "2026-12-03T01:12:45.361Z"
+    },
+    "signal": {
+      "classification": "insufficient_data",
+      "socialMomentum": null,
+      "reasonCodes": [
+        "NO_7D_BASELINE",
+        "NOT_OBSERVED_IN_COMPLETE_CHART"
+      ],
+      "evidenceCoverage": "partial",
+      "windowDays": 7,
+      "alertCandidate": false
+    },
+    "provenance": [
+      {
+        "provider": "tikhub",
+        "source": "instagram",
+        "endpoint": "instagram_v1_fetch_music_posts",
+        "sourceRecordId": "1488376216502989",
+        "metric": "reels_using_audio",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer+musicbrainz",
+        "source": "n1-matching-core",
+        "fieldGroup": "recording",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer",
+        "source": "deezer_charts_playlist_3155776842",
+        "fieldGroup": "chart",
+        "observedAt": "2026-12-03T01:12:45.361Z"
+      }
+    ],
+    "warnings": [],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "runId": "u83DNHLye71UY57H7",
+    "monitorId": "readme-demo",
+    "observedAt": "2026-12-03T01:12:11.077Z",
+    "platform": "instagram",
+    "soundId": "1514286053858757",
+    "soundUrl": "https://www.instagram.com/reels/audio/1514286053858757/",
+    "title": "Pop",
+    "artist": "ILLIT",
+    "originalAudio": false,
+    "discoveredBy": "pop",
+    "social": {
+      "market": null,
+      "usageCount": 5300,
+      "usageUnit": "reels_using_audio",
+      "rank": null,
+      "rankScope": null,
+      "isTrending": false,
+      "metricAsOf": "2026-12-03T01:12:11.077Z",
+      "growth1dPct": null,
+      "growth1dAbsolute": null,
+      "growth7dPct": null,
+      "growth7dAbsolute": null,
+      "growth28dPct": null,
+      "growth28dAbsolute": null,
+      "baselineAt": null,
+      "baselineElapsedHours": null,
+      "rankChange": null
+    },
+    "recording": {
+      "isrc": null,
+      "recordingKey": null,
+      "title": null,
+      "artists": [],
+      "matchStatus": "ambiguous",
+      "confidence": 1,
+      "matchReasons": [
+        "SEVERAL_RECORDINGS_FIT_EQUALLY"
+      ],
+      "links": {
+        "deezer": null,
+        "appleMusic": null,
+        "spotify": null
+      }
+    },
+    "chart": {
+      "provider": "deezer",
+      "market": "GLOBAL",
+      "chartId": "3155776842",
+      "depth": 100,
+      "coverage": "complete",
+      "status": "not_applicable",
+      "rank": null,
+      "priorRank": null,
+      "rankChange": null,
+      "asOf": "2026-12-03T01:12:45.361Z"
+    },
+    "signal": {
+      "classification": "insufficient_data",
+      "socialMomentum": null,
+      "reasonCodes": [
+        "NO_7D_BASELINE",
+        "RECORDING_NOT_MATCHED"
+      ],
+      "evidenceCoverage": "insufficient",
+      "windowDays": 7,
+      "alertCandidate": false
+    },
+    "provenance": [
+      {
+        "provider": "tikhub",
+        "source": "instagram",
+        "endpoint": "instagram_v1_fetch_music_posts",
+        "sourceRecordId": "1514286053858757",
+        "metric": "reels_using_audio",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer",
+        "source": "deezer_charts_playlist_3155776842",
+        "fieldGroup": "chart",
+        "observedAt": "2026-12-03T01:12:45.361Z"
+      }
+    ],
+    "warnings": [],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "runId": "u83DNHLye71UY57H7",
+    "monitorId": "readme-demo",
+    "observedAt": "2026-12-03T01:12:11.077Z",
+    "platform": "instagram",
+    "soundId": "1784395118303524",
+    "soundUrl": "https://www.instagram.com/reels/audio/1784395118303524/",
+    "title": "Snowman",
+    "artist": "Sia",
+    "originalAudio": false,
+    "discoveredBy": "trending",
+    "social": {
+      "market": null,
+      "usageCount": 1400000,
+      "usageUnit": "reels_using_audio",
+      "rank": null,
+      "rankScope": null,
+      "isTrending": true,
+      "metricAsOf": "2026-12-03T01:12:11.077Z",
+      "growth1dPct": null,
+      "growth1dAbsolute": null,
+      "growth7dPct": null,
+      "growth7dAbsolute": null,
+      "growth28dPct": null,
+      "growth28dAbsolute": null,
+      "baselineAt": null,
+      "baselineElapsedHours": null,
+      "rankChange": null
+    },
+    "recording": {
+      "isrc": "USAT21704212",
+      "recordingKey": "isrc:USAT21704212",
+      "title": "Snowman",
+      "artists": [
+        "Sia"
+      ],
+      "matchStatus": "matched",
+      "confidence": 1,
+      "matchReasons": [
+        "TITLE_ARTIST_VERSION_MATCH"
+      ],
+      "links": {
+        "deezer": "https://www.deezer.com/track/576178932",
+        "appleMusic": "https://music.apple.com/us/album/snowman/1440098012?i=1440098017",
+        "spotify": "https://open.spotify.com/track/3hAkRbeNu0CsRqJJfVfdl0"
+      }
+    },
+    "chart": {
+      "provider": "deezer",
+      "market": "GLOBAL",
+      "chartId": "3155776842",
+      "depth": 100,
+      "coverage": "complete",
+      "status": "observed",
+      "rank": 13,
+      "priorRank": null,
+      "rankChange": null,
+      "asOf": "2026-12-03T01:12:45.361Z"
+    },
+    "signal": {
+      "classification": "chart_present",
+      "socialMomentum": null,
+      "reasonCodes": [
+        "NO_7D_BASELINE",
+        "OBSERVED_IN_CHART"
+      ],
+      "evidenceCoverage": "partial",
+      "windowDays": 7,
+      "alertCandidate": false
+    },
+    "provenance": [
+      {
+        "provider": "tikhub",
+        "source": "instagram",
+        "endpoint": "instagram_v1_fetch_music_posts",
+        "sourceRecordId": "1784395118303524",
+        "metric": "reels_using_audio",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer+musicbrainz",
+        "source": "n1-matching-core",
+        "fieldGroup": "recording",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer",
+        "source": "deezer_charts_playlist_3155776842",
+        "fieldGroup": "chart",
+        "observedAt": "2026-12-03T01:12:45.361Z"
+      }
+    ],
+    "warnings": [],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "runId": "u83DNHLye71UY57H7",
+    "monitorId": "readme-demo",
+    "observedAt": "2026-12-03T01:12:11.077Z",
+    "platform": "instagram",
+    "soundId": "2104752563646489",
+    "soundUrl": "https://www.instagram.com/reels/audio/2104752563646489/",
+    "title": "Pop",
+    "artist": "Harry Styles",
+    "originalAudio": false,
+    "discoveredBy": "pop",
+    "social": {
+      "market": null,
+      "usageCount": 25000,
+      "usageUnit": "reels_using_audio",
+      "rank": null,
+      "rankScope": null,
+      "isTrending": false,
+      "metricAsOf": "2026-12-03T01:12:11.077Z",
+      "growth1dPct": null,
+      "growth1dAbsolute": null,
+      "growth7dPct": null,
+      "growth7dAbsolute": null,
+      "growth28dPct": null,
+      "growth28dAbsolute": null,
+      "baselineAt": null,
+      "baselineElapsedHours": null,
+      "rankChange": null
+    },
+    "recording": {
+      "isrc": "USSM12600104",
+      "recordingKey": "isrc:USSM12600104",
+      "title": "Pop",
+      "artists": [
+        "Harry Styles"
+      ],
+      "matchStatus": "matched",
+      "confidence": 1,
+      "matchReasons": [
+        "TITLE_ARTIST_VERSION_MATCH"
+      ],
+      "links": {
+        "deezer": "https://www.deezer.com/track/3881984711",
+        "appleMusic": "https://music.apple.com/us/song/1870984047",
+        "spotify": "https://open.spotify.com/track/028i7HBfp8uE5epmx5ieMA"
+      }
+    },
+    "chart": {
+      "provider": "deezer",
+      "market": "GLOBAL",
+      "chartId": "3155776842",
+      "depth": 100,
+      "coverage": "complete",
+      "status": "not_observed_in_scope",
+      "rank": null,
+      "priorRank": null,
+      "rankChange": null,
+      "asOf": "2026-12-03T01:12:45.361Z"
+    },
+    "signal": {
+      "classification": "insufficient_data",
+      "socialMomentum": null,
+      "reasonCodes": [
+        "NO_7D_BASELINE",
+        "NOT_OBSERVED_IN_COMPLETE_CHART"
+      ],
+      "evidenceCoverage": "partial",
+      "windowDays": 7,
+      "alertCandidate": false
+    },
+    "provenance": [
+      {
+        "provider": "tikhub",
+        "source": "instagram",
+        "endpoint": "instagram_v1_fetch_music_posts",
+        "sourceRecordId": "2104752563646489",
+        "metric": "reels_using_audio",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer+musicbrainz",
+        "source": "n1-matching-core",
+        "fieldGroup": "recording",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer",
+        "source": "deezer_charts_playlist_3155776842",
+        "fieldGroup": "chart",
+        "observedAt": "2026-12-03T01:12:45.361Z"
+      }
+    ],
+    "warnings": [],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "runId": "u83DNHLye71UY57H7",
+    "monitorId": "readme-demo",
+    "observedAt": "2026-12-03T01:12:11.077Z",
+    "platform": "instagram",
+    "soundId": "225930655542444",
+    "soundUrl": "https://www.instagram.com/reels/audio/225930655542444/",
+    "title": "All I Want For Christmas Is You (Magical Christmas Mix)",
+    "artist": "Mariah Carey",
+    "originalAudio": false,
+    "discoveredBy": "trending",
+    "social": {
+      "market": null,
+      "usageCount": 1400000,
+      "usageUnit": "reels_using_audio",
+      "rank": null,
+      "rankScope": null,
+      "isTrending": false,
+      "metricAsOf": "2026-12-03T01:12:11.077Z",
+      "growth1dPct": null,
+      "growth1dAbsolute": null,
+      "growth7dPct": null,
+      "growth7dAbsolute": null,
+      "growth28dPct": null,
+      "growth28dAbsolute": null,
+      "baselineAt": null,
+      "baselineElapsedHours": null,
+      "rankChange": null
+    },
+    "recording": {
+      "isrc": "USQX92005056",
+      "recordingKey": "isrc:USQX92005056",
+      "title": "All I Want For Christmas Is You (Magical Christmas Mix)",
+      "artists": [
+        "Mariah Carey"
+      ],
+      "matchStatus": "matched",
+      "confidence": 1,
+      "matchReasons": [
+        "TITLE_ARTIST_VERSION_MATCH"
+      ],
+      "links": {
+        "deezer": "https://www.deezer.com/track/1166772592",
+        "appleMusic": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you-magical-christmas-mix/1541405636?i=1541405925",
+        "spotify": null
+      }
+    },
+    "chart": {
+      "provider": "deezer",
+      "market": "GLOBAL",
+      "chartId": "3155776842",
+      "depth": 100,
+      "coverage": "complete",
+      "status": "not_observed_in_scope",
+      "rank": null,
+      "priorRank": null,
+      "rankChange": null,
+      "asOf": "2026-12-03T01:12:45.361Z"
+    },
+    "signal": {
+      "classification": "insufficient_data",
+      "socialMomentum": null,
+      "reasonCodes": [
+        "NO_7D_BASELINE",
+        "NOT_OBSERVED_IN_COMPLETE_CHART"
+      ],
+      "evidenceCoverage": "partial",
+      "windowDays": 7,
+      "alertCandidate": false
+    },
+    "provenance": [
+      {
+        "provider": "tikhub",
+        "source": "instagram",
+        "endpoint": "instagram_v1_fetch_music_posts",
+        "sourceRecordId": "225930655542444",
+        "metric": "reels_using_audio",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer+musicbrainz",
+        "source": "n1-matching-core",
+        "fieldGroup": "recording",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer",
+        "source": "deezer_charts_playlist_3155776842",
+        "fieldGroup": "chart",
+        "observedAt": "2026-12-03T01:12:45.361Z"
+      }
+    ],
+    "warnings": [],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "runId": "u83DNHLye71UY57H7",
+    "monitorId": "readme-demo",
+    "observedAt": "2026-12-03T01:12:11.077Z",
+    "platform": "instagram",
+    "soundId": "265839606204989",
+    "soundUrl": "https://www.instagram.com/reels/audio/265839606204989/",
+    "title": "Good Time",
+    "artist": "Alex Blue",
+    "originalAudio": false,
+    "discoveredBy": "pop",
+    "social": {
+      "market": null,
+      "usageCount": 817000,
+      "usageUnit": "reels_using_audio",
+      "rank": null,
+      "rankScope": null,
+      "isTrending": false,
+      "metricAsOf": "2026-12-03T01:12:11.077Z",
+      "growth1dPct": null,
+      "growth1dAbsolute": null,
+      "growth7dPct": null,
+      "growth7dAbsolute": null,
+      "growth28dPct": null,
+      "growth28dAbsolute": null,
+      "baselineAt": null,
+      "baselineElapsedHours": null,
+      "rankChange": null
+    },
+    "recording": {
+      "isrc": "TCAIS2410632",
+      "recordingKey": "isrc:TCAIS2410632",
+      "title": "Good Time",
+      "artists": [
+        "Alex Blue"
+      ],
+      "matchStatus": "matched",
+      "confidence": 1,
+      "matchReasons": [
+        "TITLE_ARTIST_VERSION_MATCH"
+      ],
+      "links": {
+        "deezer": "https://www.deezer.com/track/3032940271",
+        "appleMusic": "https://music.apple.com/us/album/good-time/1772530333?i=1772530550",
+        "spotify": null
+      }
+    },
+    "chart": {
+      "provider": "deezer",
+      "market": "GLOBAL",
+      "chartId": "3155776842",
+      "depth": 100,
+      "coverage": "complete",
+      "status": "not_observed_in_scope",
+      "rank": null,
+      "priorRank": null,
+      "rankChange": null,
+      "asOf": "2026-12-03T01:12:45.361Z"
+    },
+    "signal": {
+      "classification": "insufficient_data",
+      "socialMomentum": null,
+      "reasonCodes": [
+        "NO_7D_BASELINE",
+        "NOT_OBSERVED_IN_COMPLETE_CHART"
+      ],
+      "evidenceCoverage": "partial",
+      "windowDays": 7,
+      "alertCandidate": false
+    },
+    "provenance": [
+      {
+        "provider": "tikhub",
+        "source": "instagram",
+        "endpoint": "instagram_v1_fetch_music_posts",
+        "sourceRecordId": "265839606204989",
+        "metric": "reels_using_audio",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer+musicbrainz",
+        "source": "n1-matching-core",
+        "fieldGroup": "recording",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer",
+        "source": "deezer_charts_playlist_3155776842",
+        "fieldGroup": "chart",
+        "observedAt": "2026-12-03T01:12:45.361Z"
+      }
+    ],
+    "warnings": [],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "runId": "u83DNHLye71UY57H7",
+    "monitorId": "readme-demo",
+    "observedAt": "2026-12-03T01:12:11.077Z",
+    "platform": "instagram",
+    "soundId": "357391828186054",
+    "soundUrl": "https://www.instagram.com/reels/audio/357391828186054/",
+    "title": "Last Christmas (Remastered)",
+    "artist": "Wham!",
+    "originalAudio": false,
+    "discoveredBy": "trending",
+    "social": {
+      "market": null,
+      "usageCount": 1000000,
+      "usageUnit": "reels_using_audio",
+      "rank": null,
+      "rankScope": null,
+      "isTrending": false,
+      "metricAsOf": "2026-12-03T01:12:11.077Z",
+      "growth1dPct": null,
+      "growth1dAbsolute": null,
+      "growth7dPct": null,
+      "growth7dAbsolute": null,
+      "growth28dPct": null,
+      "growth28dAbsolute": null,
+      "baselineAt": null,
+      "baselineElapsedHours": null,
+      "rankChange": null
+    },
+    "recording": {
+      "isrc": "GBARL0601611",
+      "recordingKey": "isrc:GBARL0601611",
+      "title": "Last Christmas (Remastered)",
+      "artists": [
+        "Wham!"
+      ],
+      "matchStatus": "matched",
+      "confidence": 1,
+      "matchReasons": [
+        "TITLE_ARTIST_VERSION_MATCH"
+      ],
+      "links": {
+        "deezer": "https://www.deezer.com/track/15626282",
+        "appleMusic": null,
+        "spotify": "https://open.spotify.com/track/16aHeqAB7E7YaIFgWF7WtW"
+      }
+    },
+    "chart": {
+      "provider": "deezer",
+      "market": "GLOBAL",
+      "chartId": "3155776842",
+      "depth": 100,
+      "coverage": "complete",
+      "status": "not_observed_in_scope",
+      "rank": null,
+      "priorRank": null,
+      "rankChange": null,
+      "asOf": "2026-12-03T01:12:45.361Z"
+    },
+    "signal": {
+      "classification": "insufficient_data",
+      "socialMomentum": null,
+      "reasonCodes": [
+        "NO_7D_BASELINE",
+        "NOT_OBSERVED_IN_COMPLETE_CHART"
+      ],
+      "evidenceCoverage": "partial",
+      "windowDays": 7,
+      "alertCandidate": false
+    },
+    "provenance": [
+      {
+        "provider": "tikhub",
+        "source": "instagram",
+        "endpoint": "instagram_v1_fetch_music_posts",
+        "sourceRecordId": "357391828186054",
+        "metric": "reels_using_audio",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer+musicbrainz",
+        "source": "n1-matching-core",
+        "fieldGroup": "recording",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer",
+        "source": "deezer_charts_playlist_3155776842",
+        "fieldGroup": "chart",
+        "observedAt": "2026-12-03T01:12:45.361Z"
+      }
+    ],
+    "warnings": [],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "runId": "u83DNHLye71UY57H7",
+    "monitorId": "readme-demo",
+    "observedAt": "2026-12-03T01:12:11.077Z",
+    "platform": "instagram",
+    "soundId": "742610965204563",
+    "soundUrl": "https://www.instagram.com/reels/audio/742610965204563/",
+    "title": "I Don't Just Talk I Do It",
+    "artist": "Warren Macoo",
+    "originalAudio": false,
+    "discoveredBy": "hip hop",
+    "social": {
+      "market": null,
+      "usageCount": 201000,
+      "usageUnit": "reels_using_audio",
+      "rank": null,
+      "rankScope": null,
+      "isTrending": false,
+      "metricAsOf": "2026-12-03T01:12:11.077Z",
+      "growth1dPct": null,
+      "growth1dAbsolute": null,
+      "growth7dPct": null,
+      "growth7dAbsolute": null,
+      "growth28dPct": null,
+      "growth28dAbsolute": null,
+      "baselineAt": null,
+      "baselineElapsedHours": null,
+      "rankChange": null
+    },
+    "recording": {
+      "isrc": "QZZ7R2594861",
+      "recordingKey": "isrc:QZZ7R2594861",
+      "title": "I Don't Just Talk I Do It",
+      "artists": [
+        "Warren Macoo"
+      ],
+      "matchStatus": "matched",
+      "confidence": 1,
+      "matchReasons": [
+        "TITLE_ARTIST_VERSION_MATCH"
+      ],
+      "links": {
+        "deezer": "https://www.deezer.com/track/3542390721",
+        "appleMusic": null,
+        "spotify": null
+      }
+    },
+    "chart": {
+      "provider": "deezer",
+      "market": "GLOBAL",
+      "chartId": "3155776842",
+      "depth": 100,
+      "coverage": "complete",
+      "status": "not_observed_in_scope",
+      "rank": null,
+      "priorRank": null,
+      "rankChange": null,
+      "asOf": "2026-12-03T01:12:45.361Z"
+    },
+    "signal": {
+      "classification": "insufficient_data",
+      "socialMomentum": null,
+      "reasonCodes": [
+        "NO_7D_BASELINE",
+        "NOT_OBSERVED_IN_COMPLETE_CHART"
+      ],
+      "evidenceCoverage": "partial",
+      "windowDays": 7,
+      "alertCandidate": false
+    },
+    "provenance": [
+      {
+        "provider": "tikhub",
+        "source": "instagram",
+        "endpoint": "instagram_v1_fetch_music_posts",
+        "sourceRecordId": "742610965204563",
+        "metric": "reels_using_audio",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer+musicbrainz",
+        "source": "n1-matching-core",
+        "fieldGroup": "recording",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer",
+        "source": "deezer_charts_playlist_3155776842",
+        "fieldGroup": "chart",
+        "observedAt": "2026-12-03T01:12:45.361Z"
+      }
+    ],
+    "warnings": [],
+    "billable": true
+  },
+  {
+    "schemaVersion": "1.0",
+    "runId": "u83DNHLye71UY57H7",
+    "monitorId": "readme-demo",
+    "observedAt": "2026-12-03T01:12:11.077Z",
+    "platform": "instagram",
+    "soundId": "814301502243501",
+    "soundUrl": "https://www.instagram.com/reels/audio/814301502243501/",
+    "title": "Still D.R.E. (Instrumental)",
+    "artist": "Dr. Dre",
+    "originalAudio": false,
+    "discoveredBy": "hip hop",
+    "social": {
+      "market": null,
+      "usageCount": null,
+      "usageUnit": "reels_using_audio",
+      "rank": null,
+      "rankScope": null,
+      "isTrending": null,
+      "metricAsOf": "2026-12-03T01:12:11.077Z",
+      "growth1dPct": null,
+      "growth1dAbsolute": null,
+      "growth7dPct": null,
+      "growth7dAbsolute": null,
+      "growth28dPct": null,
+      "growth28dAbsolute": null,
+      "baselineAt": null,
+      "baselineElapsedHours": null,
+      "rankChange": null
+    },
+    "recording": {
+      "isrc": "USIR19905032",
+      "recordingKey": "isrc:USIR19905032",
+      "title": "Still D.R.E. (Instrumental)",
+      "artists": [
+        "Dr. Dre"
+      ],
+      "matchStatus": "matched",
+      "confidence": 1,
+      "matchReasons": [
+        "TITLE_ARTIST_VERSION_MATCH"
+      ],
+      "links": {
+        "deezer": "https://www.deezer.com/track/1579530",
+        "appleMusic": "https://music.apple.com/us/album/still-d-r-e-instrumental/1440869002?i=1440869007",
+        "spotify": null
+      }
+    },
+    "chart": {
+      "provider": "deezer",
+      "market": "GLOBAL",
+      "chartId": "3155776842",
+      "depth": 100,
+      "coverage": "complete",
+      "status": "not_observed_in_scope",
+      "rank": null,
+      "priorRank": null,
+      "rankChange": null,
+      "asOf": "2026-12-03T01:12:45.361Z"
+    },
+    "signal": {
+      "classification": "insufficient_data",
+      "socialMomentum": null,
+      "reasonCodes": [
+        "USAGE_METRIC_UNAVAILABLE",
+        "NOT_OBSERVED_IN_COMPLETE_CHART"
+      ],
+      "evidenceCoverage": "partial",
+      "windowDays": 7,
+      "alertCandidate": false
+    },
+    "provenance": [
+      {
+        "provider": "tikhub",
+        "source": "instagram",
+        "endpoint": "instagram_v1_fetch_music_posts",
+        "sourceRecordId": "814301502243501",
+        "metric": "reels_using_audio",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer+musicbrainz",
+        "source": "n1-matching-core",
+        "fieldGroup": "recording",
+        "observedAt": "2026-12-03T01:12:11.077Z"
+      },
+      {
+        "provider": "deezer",
+        "source": "deezer_charts_playlist_3155776842",
+        "fieldGroup": "chart",
+        "observedAt": "2026-12-03T01:12:45.361Z"
+      }
+    ],
+    "warnings": [
+      "usage_count_unavailable"
+    ],
+    "billable": false
+  }
+]
